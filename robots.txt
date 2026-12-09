@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://darthedu.github.io/sitemap.xml
+Sitemap: https://darthedu.github.io/mi-portafolio/sitemap.xml
